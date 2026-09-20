@@ -20,4 +20,5 @@ git push
 ## Line Breaks/Spacing  
 - Double space at the end of a line  
 - Double enter for a paragraph break  
-- <br> HTML line break tags  
+- HTML line break tags <br>  
+<!-- Fixed HTML line break tag pushing text down when in the front-->
