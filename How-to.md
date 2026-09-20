@@ -1,10 +1,23 @@
-#Stage changes in current directory/child (Not committed)
-git add .
+# Git specific commands  
+## Stage changes in current directory/child  
+git add .  
+<-- Not comitting changes>  
+<-- For specific file names/not the whole directory/unintended hidden files use 'git add filename.md.' -->  
+
+## What was staged?  
+git status  
+
+## Commit changes with a message  
+git commit -m  
 
 
-#Commit changes with a message
-git commit -m
+## Updates GitHub  
+git push  
+<-- First time use git push origin master -->  
 
 
-#Updates GitHub
-git push
+# Formatting  
+## Line Breaks/Spacing  
+- Double space at the end of a line  
+- Double enter for a paragraph break  
+- <br> HTML line break tags  
