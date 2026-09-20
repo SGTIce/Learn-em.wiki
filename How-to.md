@@ -14,11 +14,3 @@ git commit -m
 ## Updates GitHub  
 git push  
 <!-- First time use git push origin master -->  
-
-
-# Formatting  
-## Line Breaks/Spacing  
-- Double space at the end of a line  
-- Double enter for a paragraph break  
-- HTML line break tags <br>  
-<!-- Fixed HTML line break tag pushing text down when in the front-->
